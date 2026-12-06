@@ -27,10 +27,11 @@
                         'github' => 'devicon-github-original',
                         'figma' => 'devicon-figma-plain',
                         'bootstrap' => 'devicon-bootstrap-plain',
-                        'tailwind' => 'devicon-tailwindcss-original',
+                        'tailwindcss' => 'devicon-tailwindcss-original',
                         'postman' => 'devicon-postman-plain',
                         'canva' => 'devicon-canva-original',
                         'photoshop' => 'devicon-photoshop-plain',
+                        'nodejs' => 'devicon-nodejs-plain',
                     ];
 
                     $iconClass = $iconClasses[strtolower($skill['skill_icon'])] ?? 'fa-solid fa-code';

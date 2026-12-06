@@ -98,6 +98,11 @@ class SkillSeeder extends Seeder
                 'skill_name' => 'Photoshop',
                 'skill_icon' => 'photoshop',
             ],
+
+            [
+                'skill_name' => 'NodeJS',
+                'skill_icon' => 'nodejs'
+            ],
         ];
 
         $now = date('Y-m-d H:i:s');
